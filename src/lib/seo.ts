@@ -1,4 +1,4 @@
-export const SITE_URL = "https://iptvtrimestral.online";
+export const SITE_URL = "https://iptvtrimestral.site";
 export const SITE_NAME = "IPTV Trimestral";
 export const SITE_TAGLINE =
   "IPTV Trimestral em 4K sem travar — 35.000+ canais por R$90 (90 dias)";

@@ -31,6 +31,6 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://iptvtrimestral.online/sitemap.xml
-# LLMs Context: https://iptvtrimestral.online/llms.txt
-# Extended LLMs Context: https://iptvtrimestral.online/llms-full.txt
+Sitemap: https://iptvtrimestral.site/sitemap.xml
+# LLMs Context: https://iptvtrimestral.site/llms.txt
+# Extended LLMs Context: https://iptvtrimestral.site/llms-full.txt
