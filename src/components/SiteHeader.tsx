@@ -49,7 +49,7 @@ export function SiteHeader() {
             width={36}
             height={36}
             decoding="async"
-            className="size-9 shrink-0 drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]"
+            className="size-9 shrink-0 drop-shadow-[0_0_12px_rgba(249,115,22,0.45)] transition-transform duration-200 hover:scale-105"
           />
           <span className="flex items-center gap-2">
             <span>IPTV Trimestral</span>
