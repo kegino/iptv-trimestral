@@ -420,7 +420,7 @@ function Index() {
                     {post.description}
                   </p>
                   <div className="mt-4 flex items-center gap-3 text-xs text-[#9C8D7E]">
-                    <span>{new Date(post.date).toLocaleDateString("pt-BR")}</span>
+                    <span>{new Date(post.date).toLocaleDateString("pt-BR", { timeZone: "UTC" })}</span>
                     <span aria-hidden="true">•</span>
                     <span className="inline-flex items-center gap-1">
                       <Clock className="size-3" aria-hidden="true" />{" "}
