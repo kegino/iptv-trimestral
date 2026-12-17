@@ -7,8 +7,8 @@ import {
   PiggyBank,
   Sparkles,
   Trophy,
-  Zap,
-} from "lucide-react";
+  Zap
+        } from "lucide-react";
 import { canonicalUrl, pageMeta, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -23,47 +23,47 @@ import heroBg from "@/assets/hero-bg.webp";
 const TITLE =
   "IPTV Trimestral — Plano de 90 Dias em 4K Sem Travar | 35.000+ Canais";
 const DESCRIPTION =
-  "Assine o plano IPTV Trimestral por R$90 (R$30/mês): 90 dias com 35.000+ canais, filmes, séries e futebol em 4K H265 sem travar. Teste grátis pelo WhatsApp.";
+  "Assine o plano IPTV Trimestral por R$100 (R$33,33/mês): 90 dias com 35.000+ canais, filmes, séries e futebol em 4K H265 sem travar. Teste grátis pelo WhatsApp.";
 
 const QUARTERLY_HIGHLIGHTS = [
   {
     icon: PiggyBank,
     title: "Economia real de R$15 no trimestre",
-    desc: "Em vez de pagar 3× R$35 (R$105), o IPTV 3 meses sai por R$90 — apenas R$30/mês sem mexer na qualidade.",
-  },
+    desc: "Em vez de pagar 3× R$35 (R$105), o IPTV 3 meses sai por R$100 — apenas R$33,33/mês sem mexer na qualidade."
+        },
   {
     icon: Trophy,
     title: "Campeonatos e séries sem cortes",
-    desc: "Noventa dias cobrem mata-matas inteiros de Libertadores, Champions, Brasileirão e temporadas completas de séries.",
-  },
+    desc: "Noventa dias cobrem mata-matas inteiros de Libertadores, Champions, Brasileirão e temporadas completas de séries."
+        },
   {
     icon: Zap,
     title: "Servidores 4K H265 de baixa latência",
-    desc: "Transmissão limpa em 4K, Full HD, HD e SD com rotas brasileiras preparadas para grandes picos de audiência.",
-  },
+    desc: "Transmissão limpa em 4K, Full HD, HD e SD com rotas brasileiras preparadas para grandes picos de audiência."
+        },
   {
     icon: Headphones,
     title: "Suporte prioritário todo o ciclo",
-    desc: "Atendimento humano diário no WhatsApp para instalar em Smart TV, TV Box, celular ou renovar sem perder favoritos.",
-  },
+    desc: "Atendimento humano diário no WhatsApp para instalar em Smart TV, TV Box, celular ou renovar sem perder favoritos."
+        },
 ];
 
 const STEPS = [
   {
     n: "01",
     title: "Valide grátis ou escolha 90 dias",
-    desc: "Peça um teste grátis no WhatsApp para comprovar o 4K sem travar ou selecione direto o plano IPTV Trimestral de R$90.",
-  },
+    desc: "Peça um teste grátis no WhatsApp para comprovar o 4K sem travar ou selecione direto o plano IPTV Trimestral de R$100."
+        },
   {
     n: "02",
     title: "Ative por Pix, cartão ou boleto",
-    desc: "Conclua o pagamento no link oficial com segurança e receba seu login e tutorial ilustrado em poucos minutos.",
-  },
+    desc: "Conclua o pagamento no link oficial com segurança e receba seu login e tutorial ilustrado em poucos minutos."
+        },
   {
     n: "03",
     title: "Curta 3 meses sem preocupação",
-    desc: "Conecte via M3U, MAG, HLS, MPEGTS ou RTMP no seu aparelho favorito e aproveite 35.000+ canais por 90 dias.",
-  },
+    desc: "Conecte via M3U, MAG, HLS, MPEGTS ou RTMP no seu aparelho favorito e aproveite 35.000+ canais por 90 dias."
+        },
 ];
 
 export const Route = createFileRoute("/")({
@@ -72,16 +72,16 @@ export const Route = createFileRoute("/")({
       title: TITLE,
       description: DESCRIPTION,
       path: "/",
-      image: "/og-image.webp",
-    }),
+      image: "/og-image.webp"
+        }),
     links: [
       { rel: "canonical", href: canonicalUrl("/") },
       {
         rel: "preload",
         as: "image",
         href: heroBg,
-        fetchpriority: "high",
-      } as any,
+        fetchpriority: "high"
+        } as any,
     ],
     scripts: [
       {
@@ -94,17 +94,11 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "IPTV Trimestral" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            bestRating: "5",
-            reviewCount: "8215",
-          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
             lowPrice: "35",
-            highPrice: "280",
+            highPrice: "300",
             offerCount: PLANS.length,
             url: `${SITE_URL}/planos`,
             availability: "https://schema.org/InStock",
@@ -114,11 +108,11 @@ export const Route = createFileRoute("/")({
               price: p.price.replace(/[^\d]/g, ""),
               priceCurrency: "BRL",
               url: `${SITE_URL}/planos`,
-              availability: "https://schema.org/InStock",
-            })),
-          },
-        }),
-      },
+              availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -127,10 +121,10 @@ export const Route = createFileRoute("/")({
           mainEntity: HOME_FAQ.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -141,14 +135,14 @@ export const Route = createFileRoute("/")({
             "@type": "ListItem",
             position: i + 1,
             url: `${SITE_URL}/blog/${p.slug}`,
-            name: p.title,
-          })),
+            name: p.title
+        }))
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: Index,
-});
+  component: Index
+        });
 
 function Index() {
   return (
@@ -187,7 +181,7 @@ function Index() {
                   <div className="flex items-center justify-between font-semibold text-[#FAF6F0]">
                     <span>Plano IPTV Trimestral (90 dias)</span>
                     <span className="font-display text-lg text-amber-400">
-                      R$90 (R$30/mês)
+                      R$100 (R$33,33/mês)
                     </span>
                   </div>
                 </div>
@@ -321,7 +315,7 @@ function Index() {
                 <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#E2D3C4]">
                   Solicite o teste grátis no WhatsApp, confira a fluidez dos
                   canais esportivos e filmes na sua TV e ative o IPTV Trimestral
-                  por R$90 quando estiver 100% convencido.
+                  por R$100 quando estiver 100% convencido.
                 </p>
               </div>
               <div className="lg:col-span-5 flex flex-col gap-3 sm:flex-row lg:flex-col lg:items-end">
@@ -334,8 +328,8 @@ function Index() {
                 />
                 <WhatsAppButton
                   href={CHECKOUT_URL}
-                  keyword="Assinar IPTV Trimestral R$90"
-                  label="Assinar 90 Dias — R$90"
+                  keyword="Assinar IPTV Trimestral R$100"
+                  label="Assinar 90 Dias — R$100"
                   variant="primary"
                   size="lg"
                   className="w-full lg:w-72"

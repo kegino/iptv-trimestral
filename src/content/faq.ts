@@ -5,12 +5,12 @@ export interface FaqItem {
 
 export const HOME_FAQ: FaqItem[] = [
   {
-    q: "O que está incluído no plano IPTV Trimestral de R$90?",
-    a: "O plano IPTV Trimestral libera 90 dias corridos de acesso ao catálogo completo com mais de 35.000 canais ao vivo, filmes, séries dubladas e legendadas, futebol, esportes, desenhos e opção Adulto (+18) em 4K, Full HD, HD e SD — saindo por apenas R$30 por mês.",
+    q: "O que está incluído no plano IPTV Trimestral de R$100?",
+    a: "O plano IPTV Trimestral libera 90 dias corridos de acesso ao catálogo completo com mais de 35.000 canais ao vivo, filmes, séries dubladas e legendadas, futebol, esportes, desenhos e opção Adulto (+18) em 4K, Full HD, HD e SD — saindo por apenas R$ 33,33 por mês.",
   },
   {
     q: "Quanto eu economizo escolhendo o IPTV 3 meses em vez do mensal?",
-    a: "Enquanto três ciclos mensais avulsos custam R$105 (3 × R$35), a assinatura IPTV 90 dias custa R$90 à vista. Você economiza R$15 no trimestre, evita renovações mensais repetitivas e mantém sua grade intacta durante campeonatos e temporadas inteiras.",
+    a: "Enquanto três ciclos mensais avulsos custam R$105 (3 × R$35), a assinatura IPTV 90 dias custa R$100 à vista. Você economiza R$15 no trimestre, evita renovações mensais repetitivas e mantém sua grade intacta durante campeonatos e temporadas inteiras.",
   },
   {
     q: "O IPTV Trimestral trava nos jogos de futebol ou horários de pico?",

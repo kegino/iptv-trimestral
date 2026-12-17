@@ -51,7 +51,7 @@ export function Hero() {
               IPTV Trimestral{" "}
               <span className="gradient-text">em 4K sem travar</span>
               <span className="mt-1 block text-[#FAF6F0]">
-                90 dias de cinema e futebol por R$90
+                90 dias de cinema e futebol por R$100
               </span>
             </h1>
 
@@ -61,7 +61,7 @@ export function Hero() {
               você garante 3 meses contínuos de acesso a mais de{" "}
               <strong className="text-[#FAF6F0]">35.000 canais ao vivo</strong>,
               filmes, séries e todos os campeonatos em servidores H265 — pagando
-              apenas <strong className="text-amber-300">R$30/mês</strong>.
+              apenas <strong className="text-amber-300">R$33,33/mês</strong>.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
@@ -81,24 +81,10 @@ export function Hero() {
             </div>
 
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-amber-500/15 pt-6">
-              <div className="flex items-center gap-1.5" aria-label="Avaliação 4,9 de 5 estrelas">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star
-                    key={i}
-                    className="size-4 fill-amber-400 text-amber-400"
-                    aria-hidden="true"
-                  />
-                ))}
-                <span className="ml-1 font-display font-bold text-[#FAF6F0]">
-                  4,9/5
-                </span>
-              </div>
+              
               <span className="hidden h-4 w-px bg-amber-500/25 sm:inline-block" aria-hidden="true" />
               <p className="text-sm text-[#B8A99A]">
-                <strong className="text-[#FAF6F0]">
-                  Mais de 8.200 assinantes ativos
-                </strong>{" "}
-                assistindo sem interrupções
+                <strong className="text-[#FAF6F0]">2 telas simultâneas inclusas</strong> e teste grátis de 4 horas sem cartão
               </p>
             </div>
           </div>
@@ -116,7 +102,7 @@ export function Hero() {
                   Destaque 90 Dias
                 </span>
                 <span className="text-xs font-medium text-amber-300">
-                  Economize R$15 vs. mensal
+                  Economize R$5 vs. mensal
                 </span>
               </div>
 
@@ -127,7 +113,7 @@ export function Hero() {
                   </p>
                   <div className="mt-1 flex items-baseline gap-2">
                     <span className="font-display text-5xl font-bold tracking-tight text-[#FAF6F0]">
-                      R$90
+                      R$100
                     </span>
                     <span className="text-sm text-[#B8A99A]">/ 90 dias</span>
                   </div>
@@ -137,7 +123,7 @@ export function Hero() {
                     Equivale a
                   </p>
                   <p className="font-display text-lg font-bold text-amber-400">
-                    R$30/mês
+                    R$33,33/mês
                   </p>
                 </div>
               </div>
@@ -156,8 +142,8 @@ export function Hero() {
               <div className="mt-6 flex flex-col gap-2.5">
                 <WhatsAppButton
                   href={CHECKOUT_URL}
-                  keyword="Plano IPTV Trimestral R$90"
-                  label="Garantir 90 Dias por R$90"
+                  keyword="Plano IPTV Trimestral R$100"
+                  label="Garantir 90 Dias por R$100"
                   variant="primary"
                   className="w-full"
                 />

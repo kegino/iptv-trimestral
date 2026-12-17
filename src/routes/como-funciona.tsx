@@ -14,7 +14,7 @@ const STEPS = [
   {
     n: "01",
     t: "Escolha seu plano ou peça teste",
-    d: "Você pode começar validando o sinal com um teste grátis no WhatsApp ou contratar direto o plano IPTV Trimestral de R$90 (90 dias).",
+    d: "Você pode começar validando o sinal com um teste grátis no WhatsApp ou contratar direto o plano IPTV Trimestral de R$100 (90 dias).",
   },
   {
     n: "02",

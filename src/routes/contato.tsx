@@ -74,7 +74,7 @@ function ContatoPage() {
             {
               icon: MessageCircle,
               t: "Assinatura e Teste Grátis",
-              d: "Quer testar o 4K antes ou contratar o plano de 90 dias por R$90? Liberamos na hora.",
+              d: "Quer testar o 4K antes ou contratar o plano de 90 dias por R$100? Liberamos na hora.",
               k: "Assinatura e Teste IPTV Trimestral",
             },
             {

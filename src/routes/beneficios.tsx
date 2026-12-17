@@ -20,13 +20,13 @@ import { CHECKOUT_URL } from "@/lib/whatsapp";
 const TITLE =
   "Benefícios do IPTV Trimestral — 90 Dias em 4K H265 Sem Travar";
 const DESCRIPTION =
-  "Conheça os diferenciais do IPTV Trimestral: economia de R$15 no ciclo de 3 meses, 35.000+ canais em 4K H265, filmes, séries, futebol e suporte humano diário.";
+  "Conheça os diferenciais do IPTV Trimestral: economia de R$5 no ciclo de 3 meses, 35.000+ canais em 4K H265, filmes, séries, futebol e suporte humano diário.";
 
 const BENEFITS = [
   {
     icon: CalendarCheck,
     t: "90 dias sem renovação mensal",
-    d: "Você paga R$90 uma única vez (R$30/mês) e passa três meses inteiros sem se preocupar com vencimentos ou cortes no fim de semana.",
+    d: "Você paga R$100 uma única vez (R$33,33/mês) e passa três meses inteiros sem se preocupar com vencimentos ou cortes no fim de semana.",
   },
   {
     icon: Zap,
@@ -139,7 +139,7 @@ function BeneficiosPage() {
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-[#D8C9BA]">
             Peça um teste grátis sem compromisso ou ative agora seu plano IPTV
-            Trimestral de 90 dias por R$90.
+            Trimestral de 90 dias por R$100.
           </p>
           <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
             <WhatsAppButton

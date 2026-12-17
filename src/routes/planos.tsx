@@ -7,9 +7,9 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 const TITLE =
-  "Planos IPTV Trimestral — 3 Meses por R$90 (R$30/mês) e Mais Opções";
+  "Planos IPTV Trimestral — 3 Meses por R$100 (R$33,33/mês) e Mais Opções";
 const DESCRIPTION =
-  "Confira os planos do IPTV Trimestral: Mensal R$35, Trimestral R$90 (90 dias), Semestral R$170 e Anual R$280. 35.000+ canais em 4K H265 sem travar.";
+  "Confira os planos do IPTV Trimestral: Mensal R$35, Trimestral R$100 (90 dias), Semestral R$170 e Anual R$300. 35.000+ canais em 4K H265 sem travar.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({
@@ -64,7 +64,7 @@ function PlanosPage() {
               <span className="gradient-text">economia de verdade</span>
             </>
           }
-          description="Todos os planos liberam a mesma grade completa de 35.000+ canais em 4K H265, filmes, séries e futebol. O plano IPTV Trimestral de R$90 é o favorito de quem quer 90 dias sem preocupação."
+          description="Todos os planos liberam a mesma grade completa de 35.000+ canais em 4K H265, filmes, séries e futebol. O plano IPTV Trimestral de R$100 é o favorito de quem quer 90 dias sem preocupação."
         />
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

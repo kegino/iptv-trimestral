@@ -125,7 +125,7 @@ const webPageSchema = {
   "@type": "WebPage",
   name: "IPTV Trimestral — Plano de 90 Dias em 4K com 35.000+ Canais",
   description:
-    "Assine o plano IPTV Trimestral por R$90 (R$30/mês): 90 dias com 35.000+ canais, filmes, séries e futebol em 4K H265 sem travar. Teste grátis pelo WhatsApp.",
+    "Assine o plano IPTV Trimestral por R$100 (R$33,33/mês): 90 dias com 35.000+ canais, filmes, séries e futebol em 4K H265 sem travar. Teste grátis pelo WhatsApp.",
   url: `${SITE_URL}/`,
   inLanguage: "pt-BR",
   about: {

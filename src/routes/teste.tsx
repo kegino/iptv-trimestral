@@ -63,7 +63,7 @@ function TestePage() {
                   <span className="gradient-text">antes de assinar 90 dias</span>
                 </>
               }
-              description="Confirme na prática a estabilidade dos nossos servidores H265, a qualidade 4K e a organização da grade antes de investir R$90 no plano trimestral."
+              description="Confirme na prática a estabilidade dos nossos servidores H265, a qualidade 4K e a organização da grade antes de investir R$100 no plano trimestral."
               center={false}
             />
             <ul className="mt-8 space-y-3">
@@ -90,7 +90,7 @@ function TestePage() {
               <WhatsAppButton
                 href={CHECKOUT_URL}
                 keyword="Assinar IPTV Trimestral 90 Dias"
-                label="Assinar Agora — R$90"
+                label="Assinar Agora — R$100"
                 variant="primary"
                 size="lg"
               />

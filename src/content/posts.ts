@@ -28,17 +28,17 @@ export const POSTS: BlogPost[] = [
     slug: "iptv-trimestral-vale-a-pena-economia",
     title: "IPTV Trimestral vale a pena? Comparativo real com o plano mensal",
     description:
-      "Colocamos o plano IPTV Trimestral (R$90 por 90 dias) lado a lado com o mensal (R$35) para mostrar economia real, praticidade e quando cada ciclo faz mais sentido.",
+      "Colocamos o plano IPTV Trimestral (R$100 por 90 dias) lado a lado com o mensal (R$35) para mostrar economia real, praticidade e quando cada ciclo faz mais sentido.",
     image: imgValeAPena,
     imageAlt:
       "Comparativo de economia entre plano IPTV Trimestral e plano mensal em 4K",
-    date: "2026-03-14",
+    date: "2026-12-03",
     author: "Redação IPTV Trimestral",
     readTime: "6 min",
     category: "Planos & Economia",
     body: [
       "Quem busca um bom serviço de televisão por internet quase sempre começa pelo plano mensal para testar a rotina de uso. Porém, já no segundo mês surge a dúvida inevitável: migrar para o IPTV Trimestral realmente compensa ou é melhor continuar renovando a cada trinta dias?",
-      "Na ponta do lápis, a matemática é direta. O ciclo mensal custa R$35 por trinta dias, o que soma R$105 ao longo de três meses consecutivos. No plano IPTV Trimestral, você paga R$90 por 90 dias corridos — equivalente a R$30 por mês — garantindo uma economia imediata de R$15 no trimestre, ou R$60 no ano se mantiver esse ritmo sem precisar imobilizar o valor de uma assinatura anual inteira.",
+      "Na ponta do lápis, a matemática é direta. O ciclo mensal custa R$35 por trinta dias, o que soma R$105 ao longo de três meses consecutivos. No plano IPTV Trimestral, você paga R$100 por 90 dias corridos — equivalente a R$ 33,33 por mês — garantindo uma economia imediata de R$15 no trimestre, ou R$60 no ano se mantiver esse ritmo sem precisar imobilizar o valor de uma assinatura anual inteira.",
       "Além do desconto financeiro, existe um ganho operacional pouco falado: a tranquilidade de não precisar lembrar de pagar boleto ou Pix a cada quatro semanas. Nada frustra mais do que sentar no sofá no domingo à tarde para assistir a uma final de campeonato e descobrir que o acesso expirou na noite anterior.",
       "Outro ponto importante é a igualdade de recursos. No IPTV Trimestral, o catálogo é exatamente o mesmo de todos os ciclos: mais de 35.000 canais ao vivo, filmes recém-lançados, séries completas dubladas e legendadas, esportes com pay-per-view, programação infantil e opção Adulto (+18), tudo distribuído com compressão H265 em 4K, Full HD, HD e SD.",
       "Para quem ainda não conhece nossa infraestrutura, a recomendação continua sendo fazer primeiro o teste grátis pelo WhatsApp. Depois de comprovar na própria tela a estabilidade do sinal e a velocidade de troca de canais, o ciclo de 90 dias entrega o ponto exato de equilíbrio entre economia inteligente e compromisso curto, sem fidelidade nem renovação automática.",
@@ -46,7 +46,7 @@ export const POSTS: BlogPost[] = [
     faq: [
       {
         q: "Quanto custa por mês ao contratar o IPTV Trimestral?",
-        a: "O valor total é R$90 para 90 dias de acesso contínuo, o que equivale a R$30 por mês — economia direta de R$15 em comparação a três renovações mensais avulsas.",
+        a: "O valor total é R$100 para 90 dias de acesso contínuo, o que equivale a R$ 33,33 por mês — economia direta de R$15 em comparação a três renovações mensais avulsas.",
       },
       {
         q: "O plano mensal tem menos canais que o plano de 3 meses?",
@@ -54,7 +54,7 @@ export const POSTS: BlogPost[] = [
       },
       {
         q: "Se eu gostar do trimestral, posso migrar depois para semestral ou anual?",
-        a: "Sim. Ao final dos 90 dias, você escolhe livremente renovar por mais 3 meses ou migrar para o semestral (R$170) ou anual (R$280) mantendo o mesmo login.",
+        a: "Sim. Ao final dos 90 dias, você escolhe livremente renovar por mais 3 meses ou migrar para o semestral (R$170) ou anual (R$300) mantendo o mesmo login.",
       },
     ],
   },
@@ -62,32 +62,32 @@ export const POSTS: BlogPost[] = [
     slug: "quanto-custa-iptv-3-meses-2026",
     title: "Quanto custa um IPTV de 3 meses em 2026 e o que está incluído",
     description:
-      "Descubra o preço justo de um IPTV 3 meses em 2026, por que fugir de listas baratas demais e tudo o que entra no pacote trimestral de R$90.",
+      "Descubra o preço justo de um IPTV 3 meses em 2026, por que fugir de listas baratas demais e tudo o que entra no pacote trimestral de R$100.",
     image: imgQuantoCusta,
     imageAlt:
       "Tabela transparente de quanto custa um IPTV de 3 meses em 2026 com 35.000 canais",
-    date: "2026-03-28",
+    date: "2026-12-06",
     author: "Redação IPTV Trimestral",
     readTime: "7 min",
     category: "Preços",
     body: [
       "Em 2026, basta uma busca rápida para encontrar anúncios de IPTV com preços que variam de valores irrisórios até mensalidades próximas às da TV por assinatura tradicional. Entender quanto custa um IPTV de 3 meses de qualidade evita cair em servidores superlotados que congelam na primeira partida decisiva.",
-      "O preço justo de uma assinatura IPTV 90 dias com infraestrutura séria, servidores dedicados H265 e suporte humano ativo gira na faixa de R$90 pelo trimestre completo — ou seja, R$30 mensais. Planos oferecidos muito abaixo desse patamar quase sempre compartilham a mesma rota entre milhares de usuários simultâneos, gerando travamentos constantes e desaparecimento do vendedor após o Pix.",
-      "Ao contratar o IPTV Trimestral por R$90, o assinante recebe um pacote completo sem taxas escondidas: mais de 35.000 canais ao vivo nacionais e internacionais, acervo sob demanda atualizado semanalmente com filmes e séries dublados e legendados, cobertura integral de futebol e esportes, grade kids e seção Adulto (+18) com proteção opcional por senha.",
+      "O preço justo de uma assinatura IPTV 90 dias com infraestrutura séria, servidores dedicados H265 e suporte humano ativo gira na faixa de R$100 pelo trimestre completo — ou seja, R$30 mensais. Planos oferecidos muito abaixo desse patamar quase sempre compartilham a mesma rota entre milhares de usuários simultâneos, gerando travamentos constantes e desaparecimento do vendedor após o Pix.",
+      "Ao contratar o IPTV Trimestral por R$100, o assinante recebe um pacote completo sem taxas escondidas: mais de 35.000 canais ao vivo nacionais e internacionais, acervo sob demanda atualizado semanalmente com filmes e séries dublados e legendados, cobertura integral de futebol e esportes, grade kids e seção Adulto (+18) com proteção opcional por senha.",
       "A compatibilidade técnica também faz parte do valor entregue. Sua credencial funciona em M3U, MAG, HLS, MPEGTS e RTMP, adaptando-se a Smart TVs Samsung, LG, Roku, Android TV, TV Box, Fire Stick, celulares e computadores. Você não paga nada extra para trocar de aplicativo caso mude de televisor durante os 90 dias.",
-      "O pagamento é feito uma única vez via Pix, cartão de crédito ou boleto em checkout seguro, com ativação concluída em minutos pelo WhatsApp. Se compararmos esse investimento de R$30/mês com a soma de três ou quatro plataformas isoladas de streaming — que facilmente ultrapassa R$160 mensais sem oferecer TV ao vivo —, o custo-benefício do ciclo trimestral fica evidente.",
+      "O pagamento é feito uma única vez via Pix, cartão de crédito ou boleto em checkout seguro, com ativação concluída em minutos pelo WhatsApp. Se compararmos esse investimento de R$33,33/mês com a soma de três ou quatro plataformas isoladas de streaming — que facilmente ultrapassa R$160 mensais sem oferecer TV ao vivo —, o custo-benefício do ciclo trimestral fica evidente.",
     ],
     faq: [
       {
         q: "Existe alguma taxa de instalação ou mensalidade extra no plano de 3 meses?",
-        a: "Não. O valor de R$90 cobre integralmente os 90 dias de assinatura e o suporte humano para instalação no seu dispositivo.",
+        a: "Não. O valor de R$100 cobre integralmente os 90 dias de assinatura e o suporte humano para instalação no seu dispositivo.",
       },
       {
         q: "Quais formas de pagamento são aceitas no IPTV Trimestral em 2026?",
         a: "Você pode pagar com Pix (confirmação instantânea), cartão de crédito ou boleto bancário pelo link oficial de assinatura.",
       },
       {
-        q: "O preço de R$90 já inclui canais em 4K e eventos esportivos?",
+        q: "O preço de R$100 já inclui canais em 4K e eventos esportivos?",
         a: "Sim. Todos os canais em 4K, Full HD, HD e SD, além de futebol e pay-per-view esportivos, já estão inclusos sem cobrança por evento.",
       },
     ],
@@ -101,7 +101,7 @@ export const POSTS: BlogPost[] = [
     image: imgComoRenovar,
     imageAlt:
       "Tutorial prático para renovar assinatura IPTV Trimestral preservando favoritos",
-    date: "2026-04-06",
+    date: "2026-12-09",
     author: "Suporte Técnico IPTV Trimestral",
     readTime: "5 min",
     category: "Tutoriais",
@@ -136,7 +136,7 @@ export const POSTS: BlogPost[] = [
     image: imgCampeonatos,
     imageAlt:
       "Ciclo de 90 dias de IPTV Trimestral ideal para campeonatos de futebol e séries em 4K",
-    date: "2026-04-15",
+    date: "2026-12-12",
     author: "Redação IPTV Trimestral",
     readTime: "6 min",
     category: "Guia IPTV",
@@ -166,7 +166,7 @@ export const POSTS: BlogPost[] = [
     image: imgDispositivos,
     imageAlt:
       "Configuração rápida do IPTV Trimestral em Smart TV, TV Box, Fire Stick e smartphone",
-    date: "2026-04-22",
+    date: "2026-12-15",
     author: "Suporte Técnico IPTV Trimestral",
     readTime: "6 min",
     category: "Dispositivos",

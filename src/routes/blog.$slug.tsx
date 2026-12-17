@@ -176,7 +176,7 @@ function PostPage() {
 
         <div className="mx-auto mt-14 max-w-3xl copper-panel rounded-3xl p-8 sm:p-10 text-center">
           <h2 className="font-display text-2xl font-bold text-[#FAF6F0] sm:text-3xl">
-            Garanta 90 dias de IPTV em 4K por R$90
+            Garanta 90 dias de IPTV em 4K por R$100
           </h2>
           <p className="mt-2.5 text-[#D8C9BA]">
             Faça seu teste grátis sem cartão ou ative diretamente o plano IPTV
@@ -191,7 +191,7 @@ function PostPage() {
             <WhatsAppButton
               href={CHECKOUT_URL}
               keyword={`Assinar IPTV Trimestral (${post.slug})`}
-              label="Assinar 90 Dias — R$90"
+              label="Assinar 90 Dias — R$100"
               variant="primary"
             />
           </div>

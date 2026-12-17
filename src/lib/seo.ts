@@ -1,7 +1,7 @@
 export const SITE_URL = "https://iptvtrimestral.site";
 export const SITE_NAME = "IPTV Trimestral";
 export const SITE_TAGLINE =
-  "IPTV Trimestral em 4K sem travar — 35.000+ canais por R$90 (90 dias)";
+  "IPTV Trimestral em 4K sem travar — 35.000+ canais por R$100 (90 dias)";
 
 export function absoluteUrl(path: string): string {
   if (path.startsWith("http")) return path;
